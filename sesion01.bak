@@ -1,0 +1,19 @@
+#lang racket
+
+(define estudiantes
+  (list
+   (list "Ana"   20 "Informatica" 9.1)
+   (list "Luis"  22 "Matematicas" 7.8)
+   (list "Marta" 19 "Informatica" 8.5)
+   (list "Pedro" 21 "Fisica"      6.9)
+   (list "Lucia" 20 "Matematicas" 9.7)))
+
+; Nivel 1: Básico
+
+;; Cantidad de estudiantes.
+(length estudiantes) ; => 5
+
+;; Obtener solo los nombres de todos los estudiantes.
+
+
+;; Filtrar los estudiantes de “Informatica”.
